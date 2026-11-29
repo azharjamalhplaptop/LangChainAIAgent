@@ -12,3 +12,4 @@ Steps:
 8. deepeval set-ollama --model=llama3:latest
 9. $env:LOCAL_MODEL_NAME = "llama3:latest"    
 10. $env:LOCAL_MODEL_BASE_URL = "http://localhost:11434"   
+11. python main.py

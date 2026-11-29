@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+chroma_db/
+reports/*
+!reports/.gitkeep
+.cache/
+.deepeval/
+.chrome_langchain_db/*
+chrome_langchain_db/*
